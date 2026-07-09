@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "model_id": "model-5103f64803",
+      "model": "Zobbler",
+      "manufacturer": "Poohbco",
+      "categories": [
+        "flow_sensors"
+      ],
+      "deployable": true,
+      "accepts_children": false,
+      "attribute_schema": [
+        {
+          "key": "length",
+          "datatype": "number",
+          "level": "instance",
+          "dimension": "length",
+          "units": "m"
+        },
+        {
+          "key": "graduation",
+          "datatype": "number",
+          "level": "model",
+          "dimension": "length",
+          "units": "m"
+        }
+      ],
+      "attribute_values": {},
+      "notes": ""
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": "inst-abee58136f",
+      "model_id": "model-5103f64803",
+      "serial": "Z1000",
+      "label": "Z",
+      "attribute_values": {
+        "length": 10.0
+      },
+      "notes": "",
+      "record_created": "2026-07-08T21:15:49.311735"
+    }
+  ]
+}
